@@ -1,8 +1,8 @@
 # from bson import ObjectId
 from fastapi import APIRouter, HTTPException
-from models.users  import User
-from config.db import conn
-from schemas.users import userEntity, usersEntity
+from app.models.users  import User
+from app.config.db import conn
+from app.schemas.users import userEntity, usersEntity
 from bson import ObjectId
 from bson.errors import InvalidId
 user=APIRouter()

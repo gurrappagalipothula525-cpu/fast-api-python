@@ -1,8 +1,8 @@
 # from bson import ObjectId
 from fastapi import APIRouter, HTTPException
-from models.departments  import Departments
-from config.db import conn
-from schemas.departmetnts import department_entity, departments_entity
+from app.models.departments  import Departments
+from app.config.db import conn
+from app.schemas.departmetnts import department_entity, departments_entity
 from bson import ObjectId
 from bson.errors import InvalidId
 departments=APIRouter()
